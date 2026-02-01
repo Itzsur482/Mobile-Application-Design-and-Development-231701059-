@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="changebgcolor">Changebgcolor</string>
+    <string name="changebkg">ChangeBkg</string>
+    <string name="changefontsize">changefontsize</string>
+    <string name="gui_components">GUI Components</string>
+    <string name="tech_lounge_counter">Tech Lounge Counter</string>
+    <string name="_0">0</string>
+    <string name="check_in">Check In</string>
+    <string name="change_font_size">Change Font Size</string>
+    <string name="check_out">Check Out</string>
+    <string name="change_font_color">Change Font Color</string>
+    <string name="change_background_color">Change Background Color</string>
+    <string name="Gui_components">GUI Components</string>
+    <string name="rajalakshmi_engineering_college">Rajalakshmi Engineering College</string>
+    <string name="Change_font_size">Change Font Size</string>
+    <string name="Change_font_color">Change Font Color</string>
+    <string name="Change_background_color">Change Background Color</string>
+</resources>
